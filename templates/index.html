@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <title>AI Food Recommendation</title>
+  <link rel="stylesheet" href="/static/css/style.css">
+</head>
+<body>
+
+<div class="container">
+  <h2>🍲 AI Food Recommendation System</h2>
+
+  <label>Language</label>
+  <select id="lang">
+    <option value="en-IN">English</option>
+    <option value="hi-IN">Hindi</option>
+    <option value="ta-IN">Tamil</option>
+    <option value="kn-IN">Kannada</option>
+    <option value="te-IN">Telugu</option>
+  </select>
+
+  <label>Ingredients / Dish Name</label>
+  <input id="ingredients" placeholder="Example: puliogare rice tamarind peanuts">
+
+  <button onclick="startVoice()">🎤 Speak</button>
+
+  <label>Cuisine</label>
+  <select id="cuisine">
+    <option>All</option>
+    {% for c in cuisines %}
+      <option>{{ c }}</option>
+    {% endfor %}
+  </select>
+
+  <button onclick="recommend()">Get Recommendations</button>
+
+  <ul id="results"></ul>
+</div>
+
+<script src="/static/js/voice.js"></script>
+</body>
+</html>

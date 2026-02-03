@@ -1,0 +1,8 @@
+pandas
+numpy
+scikit-learn
+streamlit
+pyttsx3
+SpeechRecognition
+pyaudio
+googletrans==4.0.0-rc1
